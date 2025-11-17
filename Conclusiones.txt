@@ -1,0 +1,3 @@
+Conclusiones 
+
+Las pruebas de ingreso se ejecuto correctamente teniendo en cuenta un endpoint de API
